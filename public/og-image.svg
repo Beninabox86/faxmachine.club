@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F5F0EB"/>
+
+  <!-- Subtle noise texture simulation -->
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+  <rect width="1200" height="630" filter="url(#noise)" opacity="0.03"/>
+
+  <!-- Top border line -->
+  <rect x="60" y="60" width="1080" height="1" fill="#1A1A1A" opacity="0.15"/>
+
+  <!-- Bottom border line -->
+  <rect x="60" y="570" width="1080" height="1" fill="#1A1A1A" opacity="0.15"/>
+
+  <!-- Edition label -->
+  <text x="60" y="120" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="4" fill="#1A1A1A" opacity="0.4" text-transform="uppercase">FIRST EDITION COMPENDIUM — 2026</text>
+
+  <!-- Main title -->
+  <text x="60" y="260" font-family="Georgia, Times, serif" font-size="96" fill="#1A1A1A" font-weight="500" letter-spacing="-3">FAXMACHINE</text>
+  <text x="60" y="360" font-family="Georgia, Times, serif" font-size="96" fill="#1A1A1A" font-weight="500" letter-spacing="-3">.CLUB</text>
+
+  <!-- Tagline -->
+  <text x="60" y="430" font-family="Georgia, Times, serif" font-size="24" fill="#1A1A1A" opacity="0.6" font-style="italic">Dial, Don't Scroll.</text>
+
+  <!-- Description -->
+  <text x="60" y="490" font-family="Georgia, Times, serif" font-size="16" fill="#1A1A1A" opacity="0.45">A handbook for those who would rather dial than scroll.</text>
+  <text x="60" y="514" font-family="Georgia, Times, serif" font-size="16" fill="#1A1A1A" opacity="0.45">On the preservation of obsolete machines and the discipline of thinking against the grain.</text>
+
+  <!-- Right side decorative element - fax signal dots -->
+  <circle cx="1060" cy="300" r="4" fill="#1A1A1A" opacity="0.6"/>
+  <circle cx="1060" cy="320" r="4" fill="#1A1A1A" opacity="0.3"/>
+  <circle cx="1060" cy="340" r="4" fill="#1A1A1A" opacity="0.15"/>
+
+  <!-- URL -->
+  <text x="1140" y="555" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="3" fill="#1A1A1A" opacity="0.3" text-anchor="end">FAXMACHINE.CLUB</text>
+</svg>
