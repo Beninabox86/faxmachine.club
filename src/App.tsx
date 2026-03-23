@@ -43,9 +43,9 @@ export default function App() {
           </div>
           
           <div className="flex items-center gap-4">
-            <button className="hidden md:flex items-center gap-2 bg-ink text-paper px-4 py-2 rounded-full font-mono text-[10px] tracking-widest uppercase hover:scale-105 transition-transform">
+            <a href="#experiment" className="hidden md:flex items-center gap-2 bg-ink text-paper px-4 py-2 rounded-full font-mono text-[10px] tracking-widest uppercase hover:scale-105 transition-transform">
               Join the Club <ArrowRight size={12} />
-            </button>
+            </a>
             <button 
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="md:hidden p-2"
@@ -110,12 +110,12 @@ export default function App() {
               transition={{ delay: 0.3 }}
               className="flex flex-wrap gap-4"
             >
-              <button className="bg-ink text-paper px-8 py-4 rounded-full font-serif text-lg hover:scale-105 transition-transform flex items-center gap-3">
+              <a href="#experiment" className="bg-ink text-paper px-8 py-4 rounded-full font-serif text-lg hover:scale-105 transition-transform flex items-center gap-3">
                 Join the Experiment <ArrowRight size={18} />
-              </button>
-              <button className="border border-ink/20 px-8 py-4 rounded-full font-serif text-lg hover:bg-ink/5 transition-colors">
+              </a>
+              <a href="/faxmachine_compendium.pdf" target="_blank" rel="noopener noreferrer" className="border border-ink/20 px-8 py-4 rounded-full font-serif text-lg hover:bg-ink/5 transition-colors">
                 Read the Compendium
-              </button>
+              </a>
             </motion.div>
           </div>
           
@@ -279,7 +279,7 @@ export default function App() {
             <div className="lg:col-span-6 flex flex-col justify-end lg:items-end">
               <div className="space-y-4 text-right">
                 <div className="font-mono text-[10px] tracking-widest uppercase opacity-40">Contact / Transmission</div>
-                <div className="font-serif text-2xl">hello@faxmachine.club</div>
+                <a href="mailto:hello@faxmachine.club" className="font-serif text-2xl hover:opacity-80 transition-opacity">hello@faxmachine.club</a>
                 <div className="font-mono text-[10px] tracking-widest uppercase opacity-40 mt-8">Location</div>
                 <div className="font-serif text-2xl">Federated Web / PSTN</div>
               </div>
@@ -291,9 +291,9 @@ export default function App() {
               © 2026 FAXMACHINE.CLUB — Set in Times and Helvetica.
             </div>
             <div className="flex gap-8 font-mono text-[9px] tracking-widest uppercase opacity-50">
-              <a href="#" className="hover:opacity-100 transition-opacity">Privacy</a>
-              <a href="#" className="hover:opacity-100 transition-opacity">Terms</a>
-              <a href="#" className="hover:opacity-100 transition-opacity">Manifesto</a>
+              <a href="#privacy" className="hover:opacity-100 transition-opacity">Privacy</a>
+              <a href="#protocols" className="hover:opacity-100 transition-opacity">Terms</a>
+              <a href="#medium" className="hover:opacity-100 transition-opacity">Manifesto</a>
             </div>
           </div>
         </div>

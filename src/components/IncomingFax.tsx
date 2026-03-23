@@ -67,14 +67,16 @@ export const IncomingFax = () => {
             </div>
 
             {progress === 100 && (
-              <motion.button
+              <motion.a
+                href="/faxmachine_compendium.pdf"
+                download
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 className="mt-4 w-full bg-ink text-paper py-2 font-mono text-[10px] uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-ink/90 transition-colors"
               >
                 <Download size={12} />
                 Download PDF
-              </motion.button>
+              </motion.a>
             )}
           </div>
         </motion.div>
